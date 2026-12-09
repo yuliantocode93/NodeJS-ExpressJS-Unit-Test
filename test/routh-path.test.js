@@ -11,7 +11,7 @@ app.get("/categories/*(\\d+).json", (req, res) => {
   res.send(req.originalUrl);
 });
 
-test("Tets Response", async () => {
+test("Test Response", async () => {
   let response = await request(app).get("/products/echo.json");
   expect(response.text).toBe("/products/echo.json");
 

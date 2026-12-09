@@ -18,7 +18,7 @@ app.get("/categories/:(\\d+)", (req, res) => {
 //     req.params.idProduct
 // });
 
-test("Test route params", async () => {
+test("Test route parameter", async () => {
   let response = await request(app).get("/products/echo");
   expect(response.text).toBe("Product: echo");
 
